@@ -188,7 +188,7 @@ export default function (pi: ExtensionAPI) {
 
   pi.registerEntryRenderer<ShowImageEntry>(ENTRY_TYPE, (entry, _options, theme) => {
     const data = entry.data;
-    const box = new Box(1, 1, (text) => theme.bg("customMessageBg", text));
+    const box = new Box(1, 1);
     if (!data?.data || !data.mimeType) {
       box.addChild(new Text(theme.fg("error", "show_image: no image data"), 0, 0));
       return box;
