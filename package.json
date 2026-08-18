@@ -1,0 +1,22 @@
+{
+  "name": "pi-show-image",
+  "version": "1.0.0",
+  "description": "Pi extension that displays image files inline in the terminal via the Kitty graphics protocol",
+  "license": "MIT",
+  "author": "vyniverse",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "kitty",
+    "graphics"
+  ],
+  "type": "module",
+  "pi": {
+    "extensions": ["./extensions/show-image.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  }
+}
