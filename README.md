@@ -20,13 +20,20 @@ Then restart pi or run `/reload`.
 
 ## Usage
 
-Ask the agent to show a file:
+Display an image immediately, without an LLM turn:
+
+```text
+/icat test1.png
+/show test1.png
+```
+
+Or ask the agent to show a file (the agent calls `show_image`):
 
 ```text
 show test1.png
 ```
 
-Supported types: `png`, `jpg`/`jpeg`, `gif`, `webp`, `bmp`, `avif`, `svg`. Paths are relative to the session working directory, or absolute.
+Supported types: `png`, `jpg`/`jpeg`, `gif`, `webp`, `bmp`, `avif`, `svg`. Paths are relative to the session working directory, absolute, or `~/...`.
 
 With Cursor models, the tool is exposed as `pi__show_image`. If the model uses Cursor `read` instead, ask it to use `pi__show_image`.
 
